@@ -1,3 +1,4 @@
+
 services:
   - type: web
     name: bor-shop
@@ -5,12 +6,14 @@ services:
     plan: free
     buildCommand: npm install
     startCommand: npm start
-    healthCheckPath: /api/health
+    healthCheckPath: /api/health/database
     envVars:
       - key: NODE_ENV
         value: production
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: bor-shop-db
+          property: connectionString
       - key: JWT_SECRET
         generateValue: true
       - key: ADMIN_EMAIL
@@ -23,3 +26,7 @@ services:
         sync: false
       - key: ADGEM_POSTBACK_KEY
         sync: false
+
+databases:
+  - name: bor-shop-db
+    plan: free
