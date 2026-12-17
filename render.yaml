@@ -1,12 +1,11 @@
-
 services:
   - type: web
-    name: bor-shop
+    name: bor-shop-test
     runtime: node
     plan: free
     buildCommand: npm install
     startCommand: npm start
-    healthCheckPath: /api/health/database
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
