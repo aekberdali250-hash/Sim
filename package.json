@@ -1,8 +1,8 @@
 {
   "name": "bor-shop",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "BOR SHOP marketplace with seller approval, orders and AdGem postbacks",
+  "description": "BOR SHOP marketplace with moderated classifieds, seller approval, orders and AdGem postbacks",
   "main": "server.js",
   "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
   "engines": { "node": ">=20" },
