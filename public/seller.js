@@ -19,4 +19,28 @@ function render(view="products"){
 }
 document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>render(b.dataset.view)));
 $("#sellerLogout").onclick=()=>{localStorage.removeItem("bor_token");location.href="/"};
-(async()=>{if(!token){location.href="/";return}try{const me=await api("/api/me");if(!["seller","admin"].includes(me.user.role)){toast("هذه اللوحة مخصصة لحسابات البائعين");setTimeout(()=>location.href="/",1600);return}await refresh();render("products")}catch(e){toast(e.message);setTimeout(()=>location.href="/",1800)}})();
+
+async function initSeller(){
+ const box=$("#sellerContent");
+ if(!token){
+  box.innerHTML=empty('يجب تسجيل الدخول أولاً. <a href="/">العودة إلى BOR SHOP لتسجيل الدخول</a>.');
+  return;
+ }
+ try{
+  const me=await api("/api/me");
+  if(!["seller","admin"].includes(me.user.role)){
+   box.innerHTML=empty('هذا الحساب مسجل كمشتري وليس كبائع. أنشئ حساباً جديداً واختر «بائع»، أو تواصل مع الإدارة إذا كان لديك حساب بائع بالفعل. <a href="/">العودة إلى المتجر</a>.');
+   return;
+  }
+  try{
+   await refresh();
+   render("products");
+  }catch(e){
+   box.innerHTML=empty('تعذر تحميل بيانات لوحة البائع: '+esc(e.message)+'<br><button id="sellerRetry" type="button">إعادة المحاولة</button>');
+   $("#sellerRetry").onclick=initSeller;
+  }
+ }catch(e){
+  box.innerHTML=empty('تعذر التحقق من جلسة الدخول: '+esc(e.message)+'<br><a href="/">العودة إلى المتجر وتسجيل الدخول مجدداً</a>');
+ }
+}
+initSeller();
