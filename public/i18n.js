@@ -1,5 +1,5 @@
 
-/* BOR SHOP - Arabic / French / English */
+/* BOR SHOP - Complete multilingual translation */
 (() => {
   "use strict";
 
@@ -17,11 +17,10 @@
       "مرحباً بك في BOR SHOP":"Bienvenue sur BOR SHOP",
       "كل ما تبحث عنه،":"Tout ce que vous cherchez,",
       "في مكان واحد.":"au même endroit.",
-      "تسوّق المنتجات، اكتشف العقارات والسيارات، وابحث عن الخدمات والفرص. منصة واحدة تجمع البائعين والباحثين بسهولة.":"Achetez des produits, découvrez des biens immobiliers et des voitures, et trouvez des services et des opportunités. Une seule plateforme pour tous.",
       "اكتشف المنتجات":"Découvrir les produits",
       "تصفح كل الإعلانات":"Voir toutes les annonces",
       "التسجيل مجاني":"Inscription gratuite",
-      "إعلانات بمراجعة الإدارة":"Annonces vérifiées par l'administration",
+      "إعلانات بمراجعة الإدارة":"Annonces vérifiées",
       "تواصل مباشر":"Contact direct",
       "منتجات متنوعة":"Produits variés",
       "عقارات وسيارات":"Immobilier et voitures",
@@ -38,7 +37,6 @@
       "اكتشف المزيد":"Découvrir davantage",
       "تسوّق بثقة":"Achetez en confiance",
       "منتجات مختارة":"Produits sélectionnés",
-      "اكتشف المنتجات المعروضة من البائعين على BOR SHOP.":"Découvrez les produits proposés par les vendeurs sur BOR SHOP.",
       "الكل":"Tout",
       "أزياء":"Mode",
       "إكسسوارات":"Accessoires",
@@ -49,19 +47,13 @@
       "متوفر":"Disponible",
       "سوق مفتوح للجميع":"Un marché ouvert à tous",
       "هل تبحث عن شيء آخر؟":"Vous cherchez autre chose ?",
-      "تصفح إعلانات العقارات والسيارات والخدمات والوظائف والسياحة، أو أضف طلبك ليشاهده المهتمون.":"Consultez les annonces immobilières, automobiles, de services, d'emploi et de tourisme, ou publiez votre demande.",
       "اكتشف سوق الإعلانات":"Découvrir les annonces",
       "للبائعين وأصحاب المشاريع":"Pour les vendeurs et entrepreneurs",
-      "حوّل منتجاتك إلى فرص جديدة":"Transformez vos produits en nouvelles opportunités",
-      "أنشئ حساب بائع مجاناً، أرسل منتجاتك، وتابع حالة مراجعتها من لوحة حسابك. لا يظهر الإعلان قبل موافقة الإدارة.":"Créez gratuitement un compte vendeur, soumettez vos produits et suivez leur validation depuis votre tableau de bord. Les annonces sont publiées après approbation.",
+      "حوّل منتجاتك إلى فرص جديدة":"Transformez vos produits en opportunités",
       "ابدأ البيع مجاناً":"Commencer à vendre gratuitement",
       "تواصل واضح":"Communication claire",
-      "اتفق مع البائع على التسليم والتفاصيل.":"Convenez avec le vendeur des détails et de la livraison.",
       "مراجعة الإعلانات":"Vérification des annonces",
-      "تتم مراجعة الإعلانات قبل نشرها.":"Les annonces sont vérifiées avant publication.",
       "سوق قابل للتوسع":"Un marché évolutif",
-      "أقسام متعددة ولغات مختلفة.":"Plusieurs catégories et langues.",
-      "جميع الحقوق محفوظة.":"Tous droits réservés.",
       "من نحن":"À propos",
       "الخصوصية":"Confidentialité",
       "الشروط":"Conditions",
@@ -80,27 +72,26 @@
       "زيارة المتجر":"Visiter la boutique",
       "تسجيل الخروج":"Déconnexion",
       "منتجاتي":"Mes produits",
-      "إعلاناتي":"Mes annonces",
       "إضافة منتج":"Ajouter un produit",
-      "إضافة إعلان":"Ajouter une annonce",
       "السعر":"Prix",
       "الوصف":"Description",
       "التصنيف":"Catégorie",
-      "المدينة":"Ville",
-      "التفاصيل":"Détails",
       "إرسال للمراجعة":"Soumettre pour validation",
-      "بانتظار المراجعة":"En attente de validation",
-      "مرفوض":"Refusé",
-      "موافقة":"Approuver",
-      "رفض":"Refuser",
-      "المستخدمون":"Utilisateurs",
-      "الطلبات":"Commandes",
       "حذف":"Supprimer",
-      "تأكيد الطلب":"Confirmer la commande",
       "السلة فارغة":"Le panier est vide",
       "المجموع:":"Total :",
-      "لا توجد إعلانات.":"Aucune annonce.",
-      "لا توجد طلبات":"Aucune commande"
+
+      /* Product translations */
+      "زيت":"Huile",
+      "احمر جميل":"Belle couleur rouge",
+      "سماعات لاسلكية":"Écouteurs sans fil",
+      "صوت واضح وتصميم مريح":"Son clair et design confortable",
+      "ساعة عصرية":"Montre moderne",
+      "ساعة أنيقة للاستعمال اليومي":"Montre élégante pour un usage quotidien",
+      "حقيبة يومية":"Sac quotidien",
+      "حقيبة عملية وخفيفة":"Sac pratique et léger",
+      "مصباح مكتبي":"Lampe de bureau",
+      "إضاءة مناسبة للمكتب":"Éclairage adapté au bureau"
     },
 
     en: {
@@ -114,7 +105,6 @@
       "مرحباً بك في BOR SHOP":"Welcome to BOR SHOP",
       "كل ما تبحث عنه،":"Everything you are looking for,",
       "في مكان واحد.":"in one place.",
-      "تسوّق المنتجات، اكتشف العقارات والسيارات، وابحث عن الخدمات والفرص. منصة واحدة تجمع البائعين والباحثين بسهولة.":"Shop for products, explore real estate and cars, and find services and opportunities. One platform connecting sellers and buyers.",
       "اكتشف المنتجات":"Explore Products",
       "تصفح كل الإعلانات":"Browse All Listings",
       "التسجيل مجاني":"Free Registration",
@@ -135,7 +125,6 @@
       "اكتشف المزيد":"Discover More",
       "تسوّق بثقة":"Shop with Confidence",
       "منتجات مختارة":"Featured Products",
-      "اكتشف المنتجات المعروضة من البائعين على BOR SHOP.":"Discover products listed by sellers on BOR SHOP.",
       "الكل":"All",
       "أزياء":"Fashion",
       "إكسسوارات":"Accessories",
@@ -146,19 +135,13 @@
       "متوفر":"Available",
       "سوق مفتوح للجميع":"A Marketplace Open to Everyone",
       "هل تبحث عن شيء آخر؟":"Looking for Something Else?",
-      "تصفح إعلانات العقارات والسيارات والخدمات والوظائف والسياحة، أو أضف طلبك ليشاهده المهتمون.":"Browse real estate, car, service, job and travel listings, or post your request.",
       "اكتشف سوق الإعلانات":"Explore Listings",
       "للبائعين وأصحاب المشاريع":"For Sellers & Businesses",
       "حوّل منتجاتك إلى فرص جديدة":"Turn Your Products into New Opportunities",
-      "أنشئ حساب بائع مجاناً، أرسل منتجاتك، وتابع حالة مراجعتها من لوحة حسابك. لا يظهر الإعلان قبل موافقة الإدارة.":"Create a free seller account, submit your products and track their review in your dashboard. Listings appear after admin approval.",
       "ابدأ البيع مجاناً":"Start Selling for Free",
       "تواصل واضح":"Clear Communication",
-      "اتفق مع البائع على التسليم والتفاصيل.":"Agree on delivery and details directly with the seller.",
       "مراجعة الإعلانات":"Listing Review",
-      "تتم مراجعة الإعلانات قبل نشرها.":"Listings are reviewed before publication.",
       "سوق قابل للتوسع":"A Scalable Marketplace",
-      "أقسام متعددة ولغات مختلفة.":"Multiple categories and languages.",
-      "جميع الحقوق محفوظة.":"All rights reserved.",
       "من نحن":"About Us",
       "الخصوصية":"Privacy",
       "الشروط":"Terms",
@@ -177,43 +160,43 @@
       "زيارة المتجر":"Visit Store",
       "تسجيل الخروج":"Log Out",
       "منتجاتي":"My Products",
-      "إعلاناتي":"My Listings",
       "إضافة منتج":"Add Product",
-      "إضافة إعلان":"Add Listing",
       "السعر":"Price",
       "الوصف":"Description",
       "التصنيف":"Category",
-      "المدينة":"City",
-      "التفاصيل":"Details",
       "إرسال للمراجعة":"Submit for Review",
-      "بانتظار المراجعة":"Pending Review",
-      "مرفوض":"Rejected",
-      "موافقة":"Approve",
-      "رفض":"Reject",
-      "المستخدمون":"Users",
-      "الطلبات":"Orders",
       "حذف":"Delete",
-      "تأكيد الطلب":"Confirm Order",
       "السلة فارغة":"Your cart is empty",
       "المجموع:":"Total:",
-      "لا توجد إعلانات.":"No listings.",
-      "لا توجد طلبات":"No orders"
+
+      /* Product translations */
+      "زيت":"Oil",
+      "احمر جميل":"Beautiful red color",
+      "سماعات لاسلكية":"Wireless Earbuds",
+      "صوت واضح وتصميم مريح":"Clear sound and comfortable design",
+      "ساعة عصرية":"Modern Watch",
+      "ساعة أنيقة للاستعمال اليومي":"Elegant watch for everyday use",
+      "حقيبة يومية":"Everyday Bag",
+      "حقيبة عملية وخفيفة":"Practical and lightweight bag",
+      "مصباح مكتبي":"Desk Lamp",
+      "إضاءة مناسبة للمكتب":"Suitable desk lighting"
     }
   };
 
   let lang = localStorage.getItem(KEY) || "ar";
-  const originalText = new WeakMap();
-  const originalAttrs = new WeakMap();
+  const originals = new WeakMap();
 
-  function t(value) {
+  function translate(value) {
     if (!value || lang === "ar") return value;
     const dict = translations[lang] || {};
     if (dict[value]) return dict[value];
 
     let result = value;
-    Object.keys(dict).sort((a,b) => b.length-a.length).forEach(key => {
-      result = result.split(key).join(dict[key]);
-    });
+    Object.keys(dict)
+      .sort((a, b) => b.length - a.length)
+      .forEach(key => {
+        result = result.split(key).join(dict[key]);
+      });
     return result;
   }
 
@@ -221,23 +204,28 @@
     if (!node) return;
 
     if (node.nodeType === Node.TEXT_NODE) {
-      if (!originalText.has(node)) originalText.set(node, node.nodeValue);
-      const source = originalText.get(node);
-      if (source && source.trim()) node.nodeValue = t(source);
+      if (!originals.has(node)) {
+        originals.set(node, node.nodeValue);
+      }
+      const source = originals.get(node);
+      if (source && source.trim()) {
+        node.nodeValue = translate(source);
+      }
       return;
     }
 
     if (node.nodeType !== Node.ELEMENT_NODE) return;
-    if (["SCRIPT","STYLE"].includes(node.tagName)) return;
+    if (["SCRIPT", "STYLE"].includes(node.tagName)) return;
 
-    if (!originalAttrs.has(node)) originalAttrs.set(node, {});
-    const attrs = originalAttrs.get(node);
-
-    ["placeholder","title","aria-label"].forEach(name => {
-      const value = node.getAttribute(name);
-      if (value !== null) {
-        if (!(name in attrs)) attrs[name] = value;
-        node.setAttribute(name, t(attrs[name]));
+    ["placeholder", "title", "aria-label"].forEach(attr => {
+      const key = "attr_" + attr;
+      if (node.hasAttribute(attr)) {
+        if (!originals.has(node)) originals.set(node, {});
+        const saved = originals.get(node);
+        if (saved[key] === undefined) {
+          saved[key] = node.getAttribute(attr);
+        }
+        node.setAttribute(attr, translate(saved[key]));
       }
     });
 
@@ -264,20 +252,21 @@
   }
 
   function setLanguage(value) {
-    if (!["ar","fr","en"].includes(value)) return;
+    if (!["ar", "fr", "en"].includes(value)) return;
     localStorage.setItem(KEY, value);
     lang = value;
     apply();
   }
 
   function init() {
-    // Remove the extra selector created by the old translation script.
     const oldPicker = document.getElementById("borLanguagePicker");
     if (oldPicker) oldPicker.remove();
 
     document.querySelectorAll("#language").forEach(select => {
       select.value = lang;
-      select.addEventListener("change", () => setLanguage(select.value));
+      select.addEventListener("change", () => {
+        setLanguage(select.value);
+      });
     });
 
     apply();
@@ -304,6 +293,6 @@
   window.BOR_I18N = {
     apply,
     setLanguage,
-    t
+    t: translate
   };
 })();
