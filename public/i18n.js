@@ -1,11 +1,14 @@
 
-/* BOR SHOP - Complete multilingual translation */
+/* BOR SHOP - Multilingual Translation System
+   Arabic / French / English
+*/
 (() => {
   "use strict";
 
   const KEY = "bor_shop_language";
+  const SUPPORTED = ["ar", "fr", "en"];
 
-  const translations = {
+  const dictionaries = {
     fr: {
       "الرئيسية":"Accueil",
       "المنتجات":"Produits",
@@ -20,7 +23,7 @@
       "اكتشف المنتجات":"Découvrir les produits",
       "تصفح كل الإعلانات":"Voir toutes les annonces",
       "التسجيل مجاني":"Inscription gratuite",
-      "إعلانات بمراجعة الإدارة":"Annonces vérifiées",
+      "إعلانات بمراجعة الإدارة":"Annonces vérifiées par l'administration",
       "تواصل مباشر":"Contact direct",
       "منتجات متنوعة":"Produits variés",
       "عقارات وسيارات":"Immobilier et voitures",
@@ -44,7 +47,9 @@
       "عام":"Général",
       "منزل":"Maison",
       "أضف للسلة +":"Ajouter au panier +",
+      "أضف إلى السلة":"Ajouter au panier",
       "متوفر":"Disponible",
+      "غير متوفر":"Indisponible",
       "سوق مفتوح للجميع":"Un marché ouvert à tous",
       "هل تبحث عن شيء آخر؟":"Vous cherchez autre chose ?",
       "اكتشف سوق الإعلانات":"Découvrir les annonces",
@@ -78,10 +83,50 @@
       "التصنيف":"Catégorie",
       "إرسال للمراجعة":"Soumettre pour validation",
       "حذف":"Supprimer",
+      "تعديل":"Modifier",
+      "حفظ":"Enregistrer",
+      "إلغاء":"Annuler",
+      "بحث":"Rechercher",
+      "ابحث هنا":"Rechercher ici",
       "السلة فارغة":"Le panier est vide",
       "المجموع:":"Total :",
+      "الكمية":"Quantité",
+      "الطلبات":"Commandes",
+      "طلباتي":"Mes commandes",
+      "إعلاناتي":"Mes annonces",
+      "إضافة إعلان":"Ajouter une annonce",
+      "عنوان الإعلان":"Titre de l'annonce",
+      "نوع الإعلان":"Type d'annonce",
+      "الحالة":"Statut",
+      "قيد المراجعة":"En attente de validation",
+      "مقبول":"Approuvé",
+      "مرفوض":"Refusé",
+      "عقار":"Bien immobilier",
+      "سيارة":"Voiture",
+      "خدمة":"Service",
+      "وظيفة":"Emploi",
+      "سياحة":"Tourisme",
+      "أخرى":"Autre",
+      "للبيع":"À vendre",
+      "للإيجار":"À louer",
+      "مطلوب":"Recherché",
+      "اتصل بالبائع":"Contacter le vendeur",
+      "تفاصيل الإعلان":"Détails de l'annonce",
+      "المدينة":"Ville",
+      "العنوان":"Adresse",
+      "السعر قابل للتفاوض":"Prix négociable",
+      "جميع الحقوق محفوظة":"Tous droits réservés",
+      "لا توجد منتجات":"Aucun produit disponible",
+      "لا توجد إعلانات":"Aucune annonce disponible",
+      "حدث خطأ":"Une erreur s'est produite",
+      "تم بنجاح":"Effectué avec succès",
+      "يرجى الانتظار":"Veuillez patienter",
+      "التالي":"Suivant",
+      "السابق":"Précédent",
+      "تأكيد":"Confirmer",
+      "نعم":"Oui",
+      "لا":"Non",
 
-      /* Product translations */
       "زيت":"Huile",
       "احمر جميل":"Belle couleur rouge",
       "سماعات لاسلكية":"Écouteurs sans fil",
@@ -100,7 +145,7 @@
       "العقارات والسيارات":"Real Estate & Cars",
       "حسابي":"My Account",
       "السلة":"Cart",
-      "الإدارة":"Admin",
+      "الإدارة":"Administration",
       "سوقك في مكان واحد":"Your marketplace in one place",
       "مرحباً بك في BOR SHOP":"Welcome to BOR SHOP",
       "كل ما تبحث عنه،":"Everything you are looking for,",
@@ -132,7 +177,9 @@
       "عام":"General",
       "منزل":"Home",
       "أضف للسلة +":"Add to Cart +",
+      "أضف إلى السلة":"Add to Cart",
       "متوفر":"Available",
+      "غير متوفر":"Unavailable",
       "سوق مفتوح للجميع":"A Marketplace Open to Everyone",
       "هل تبحث عن شيء آخر؟":"Looking for Something Else?",
       "اكتشف سوق الإعلانات":"Explore Listings",
@@ -145,11 +192,11 @@
       "من نحن":"About Us",
       "الخصوصية":"Privacy",
       "الشروط":"Terms",
-      "اتصل بنا":"Contact",
+      "اتصل بنا":"Contact Us",
       "العروض والمكافآت":"Offers & Rewards",
       "تسجيل الدخول":"Log In",
       "إنشاء حساب":"Create Account",
-      "البريد الإلكتروني":"Email",
+      "البريد الإلكتروني":"Email Address",
       "كلمة المرور":"Password",
       "دخول":"Log In",
       "الاسم":"Name",
@@ -166,10 +213,50 @@
       "التصنيف":"Category",
       "إرسال للمراجعة":"Submit for Review",
       "حذف":"Delete",
+      "تعديل":"Edit",
+      "حفظ":"Save",
+      "إلغاء":"Cancel",
+      "بحث":"Search",
+      "ابحث هنا":"Search here",
       "السلة فارغة":"Your cart is empty",
       "المجموع:":"Total:",
+      "الكمية":"Quantity",
+      "الطلبات":"Orders",
+      "طلباتي":"My Orders",
+      "إعلاناتي":"My Listings",
+      "إضافة إعلان":"Add Listing",
+      "عنوان الإعلان":"Listing Title",
+      "نوع الإعلان":"Listing Type",
+      "الحالة":"Status",
+      "قيد المراجعة":"Pending Review",
+      "مقبول":"Approved",
+      "مرفوض":"Rejected",
+      "عقار":"Property",
+      "سيارة":"Car",
+      "خدمة":"Service",
+      "وظيفة":"Job",
+      "سياحة":"Tourism",
+      "أخرى":"Other",
+      "للبيع":"For Sale",
+      "للإيجار":"For Rent",
+      "مطلوب":"Wanted",
+      "اتصل بالبائع":"Contact Seller",
+      "تفاصيل الإعلان":"Listing Details",
+      "المدينة":"City",
+      "العنوان":"Address",
+      "السعر قابل للتفاوض":"Price Negotiable",
+      "جميع الحقوق محفوظة":"All Rights Reserved",
+      "لا توجد منتجات":"No products available",
+      "لا توجد إعلانات":"No listings available",
+      "حدث خطأ":"An error occurred",
+      "تم بنجاح":"Successfully completed",
+      "يرجى الانتظار":"Please wait",
+      "التالي":"Next",
+      "السابق":"Previous",
+      "تأكيد":"Confirm",
+      "نعم":"Yes",
+      "لا":"No",
 
-      /* Product translations */
       "زيت":"Oil",
       "احمر جميل":"Beautiful red color",
       "سماعات لاسلكية":"Wireless Earbuds",
@@ -183,99 +270,231 @@
     }
   };
 
-  let lang = localStorage.getItem(KEY) || "ar";
   const originals = new WeakMap();
+  let lang = "ar";
+  let applying = false;
+  let observer = null;
+
+  function getLanguage() {
+    try {
+      const saved = localStorage.getItem(KEY);
+      return SUPPORTED.includes(saved) ? saved : "ar";
+    } catch (_) {
+      return "ar";
+    }
+  }
 
   function translate(value) {
-    if (!value || lang === "ar") return value;
-    const dict = translations[lang] || {};
-    if (dict[value]) return dict[value];
+    if (typeof value !== "string" || !value || lang === "ar") {
+      return value;
+    }
+
+    const dict = dictionaries[lang];
+    if (!dict) return value;
+
+    const clean = value.trim();
+    if (dict[clean]) {
+      return value.replace(clean, dict[clean]);
+    }
 
     let result = value;
-    Object.keys(dict)
-      .sort((a, b) => b.length - a.length)
-      .forEach(key => {
+    const keys = Object.keys(dict).sort(
+      (a, b) => b.length - a.length
+    );
+
+    for (const key of keys) {
+      if (result.includes(key)) {
         result = result.split(key).join(dict[key]);
-      });
+      }
+    }
+
     return result;
+  }
+
+  function saveOriginal(element, key, value) {
+    let saved = originals.get(element);
+
+    if (!saved) {
+      saved = {};
+      originals.set(element, saved);
+    }
+
+    if (!(key in saved)) {
+      saved[key] = value;
+    }
+
+    return saved[key];
+  }
+
+  function translateElement(element) {
+    if (!element || element.nodeType !== Node.ELEMENT_NODE) return;
+
+    if (["SCRIPT", "STYLE", "NOSCRIPT"].includes(element.tagName)) {
+      return;
+    }
+
+    const attributes = [
+      "placeholder",
+      "title",
+      "aria-label"
+    ];
+
+    attributes.forEach(attr => {
+      if (!element.hasAttribute(attr)) return;
+
+      const original = saveOriginal(
+        element,
+        "attr_" + attr,
+        element.getAttribute(attr)
+      );
+
+      element.setAttribute(attr, translate(original));
+    });
+
+    if (
+      element.tagName === "INPUT" &&
+      ["button", "submit", "reset"].includes(
+        (element.type || "").toLowerCase()
+      )
+    ) {
+      const original = saveOriginal(
+        element,
+        "input_value",
+        element.value
+      );
+
+      element.value = translate(original);
+    }
+
+    if (element.tagName === "OPTION") {
+      const original = saveOriginal(
+        element,
+        "option_text",
+        element.textContent
+      );
+
+      element.textContent = translate(original);
+    }
+
+    Array.from(element.childNodes).forEach(walk);
   }
 
   function walk(node) {
     if (!node) return;
 
     if (node.nodeType === Node.TEXT_NODE) {
-      if (!originals.has(node)) {
-        originals.set(node, node.nodeValue);
+      const parent = node.parentElement;
+
+      if (
+        parent &&
+        ["SCRIPT", "STYLE", "NOSCRIPT"].includes(parent.tagName)
+      ) {
+        return;
       }
-      const source = originals.get(node);
-      if (source && source.trim()) {
-        node.nodeValue = translate(source);
+
+      const original = saveOriginal(
+        node,
+        "text",
+        node.nodeValue
+      );
+
+      if (original && original.trim()) {
+        node.nodeValue = translate(original);
       }
+
       return;
     }
 
-    if (node.nodeType !== Node.ELEMENT_NODE) return;
-    if (["SCRIPT", "STYLE"].includes(node.tagName)) return;
-
-    ["placeholder", "title", "aria-label"].forEach(attr => {
-      const key = "attr_" + attr;
-      if (node.hasAttribute(attr)) {
-        if (!originals.has(node)) originals.set(node, {});
-        const saved = originals.get(node);
-        if (saved[key] === undefined) {
-          saved[key] = node.getAttribute(attr);
-        }
-        node.setAttribute(attr, translate(saved[key]));
-      }
-    });
-
-    [...node.childNodes].forEach(walk);
+    if (node.nodeType === Node.ELEMENT_NODE) {
+      translateElement(node);
+    }
   }
 
-  let applying = false;
-
   function apply() {
-    if (applying) return;
+    if (applying || !document.body) return;
+
     applying = true;
 
-    lang = localStorage.getItem(KEY) || "ar";
-    document.documentElement.lang = lang;
-    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    try {
+      lang = getLanguage();
 
-    walk(document.body);
+      document.documentElement.lang = lang;
+      document.documentElement.dir =
+        lang === "ar" ? "rtl" : "ltr";
 
-    document.querySelectorAll("#language").forEach(select => {
-      select.value = lang;
-    });
+      walk(document.body);
 
-    applying = false;
+      document.querySelectorAll("#language").forEach(select => {
+        select.value = lang;
+      });
+
+      document.querySelectorAll("[data-language]").forEach(button => {
+        button.setAttribute(
+          "aria-pressed",
+          button.dataset.language === lang ? "true" : "false"
+        );
+      });
+    } finally {
+      applying = false;
+    }
   }
 
   function setLanguage(value) {
-    if (!["ar", "fr", "en"].includes(value)) return;
-    localStorage.setItem(KEY, value);
+    if (!SUPPORTED.includes(value)) return;
+
+    try {
+      localStorage.setItem(KEY, value);
+    } catch (_) {}
+
     lang = value;
     apply();
+
+    window.dispatchEvent(
+      new CustomEvent("bor-shop-language-changed", {
+        detail: { language: value }
+      })
+    );
   }
 
   function init() {
-    const oldPicker = document.getElementById("borLanguagePicker");
-    if (oldPicker) oldPicker.remove();
+    lang = getLanguage();
 
     document.querySelectorAll("#language").forEach(select => {
       select.value = lang;
+
       select.addEventListener("change", () => {
         setLanguage(select.value);
       });
     });
 
+    document.addEventListener("change", event => {
+      if (event.target && event.target.id === "language") {
+        setLanguage(event.target.value);
+      }
+    });
+
+    document.addEventListener("click", event => {
+      const button = event.target.closest("[data-language]");
+      if (button) {
+        setLanguage(button.dataset.language);
+      }
+    });
+
     apply();
 
-    const observer = new MutationObserver(records => {
+    if (observer) observer.disconnect();
+
+    observer = new MutationObserver(records => {
       if (applying) return;
-      records.forEach(record => {
-        record.addedNodes.forEach(walk);
-      });
+
+      for (const record of records) {
+        record.addedNodes.forEach(node => {
+          if (node.nodeType === Node.ELEMENT_NODE ||
+              node.nodeType === Node.TEXT_NODE) {
+            walk(node);
+          }
+        });
+      }
     });
 
     observer.observe(document.body, {
@@ -284,15 +503,17 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", init);
-  } else {
-    init();
-  }
-
   window.BOR_I18N = {
     apply,
     setLanguage,
-    t: translate
+    t: translate,
+    getLanguage,
+    supportedLanguages: SUPPORTED
   };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
+  }
 })();
