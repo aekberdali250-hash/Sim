@@ -144,7 +144,32 @@
       "إلغاء": "Annuler",
       "الكل": "Tout",
       "أضف للسلة +": "Ajouter au panier +",
-      "أضف إلى السلة": "Ajouter au panier"
+      "أضف إلى السلة": "Ajouter au panier",
+      "العربية": "Arabe", "Français": "Français", "English": "Anglais",
+      "السياحة": "Tourisme", "أخرى": "Autres", "بيع / عرض وطلبات": "Offres et demandes",
+      "طلب أبحث عنه": "Demande recherchée", "سوق العقارات والسيارات والخدمات": "Marché immobilier, voitures et services",
+      "اعرض ما تبيعه أو تؤجره، أو انشر طلباً تبحث من خلاله عما تحتاجه.": "Publiez ce que vous vendez ou louez, ou ce que vous recherchez.",
+      "السعر (اختياري)": "Prix (facultatif)", "السعر (اتركه فارغاً عند عدم التحديد)": "Prix (laisser vide si non précisé)",
+      "المدينة / الولاية": "Ville / Wilaya", "رابط صورة HTTPS (اختياري)": "Lien image HTTPS (facultatif)",
+      "كل إعلان يمر بمراجعة الإدارة قبل ظهوره في السوق.": "Chaque annonce est vérifiée par l’administration avant sa publication.",
+      "كل الإعلانات تخضع لمراجعة الإدارة قبل النشر.": "Toutes les annonces sont vérifiées avant publication.",
+      "لا توجد إعلانات مطابقة حالياً. كن أول من ينشر إعلاناً.": "Aucune annonce correspondante. Soyez le premier à publier.",
+      "إضافة إعلان مجاني": "Publier une annonce gratuitement", "إعلاناتي": "Mes annonces",
+      "الطلبات المرتبطة بمنتجاتي": "Commandes liées à mes produits", "القسم": "Catégorie",
+      "هاتف التواصل": "Téléphone de contact", "رابط الصورة (اختياري)": "Lien image (facultatif)",
+      "إرسال المنتج للمراجعة": "Soumettre le produit pour validation", "إرسال للمراجعة": "Soumettre pour validation",
+      "إضافة منتج مباشر": "Ajouter un produit directement", "إدارة المتجر": "Gestion de la boutique",
+      "المنتجات التي تنتظر المراجعة": "Produits en attente de validation", "نقاط المستخدمين": "Points des utilisateurs",
+      "سبب الرفض (اختياري):": "Motif du refus (facultatif) :", "دون سعر": "Prix non indiqué",
+      "لا توجد إعلانات.": "Aucune annonce.", "لا توجد عناصر هنا.": "Aucun élément ici.", "فشل الطلب": "Échec de la commande",
+      "تم تحديث الطلب": "Commande mise à jour", "تم نشر الإعلان": "Annonce publiée", "تم نشر المنتج": "Produit publié",
+      "تمت الموافقة على المنتج": "Produit approuvé", "تم رفض الإعلان": "Annonce refusée", "تم رفض المنتج": "Produit refusé",
+      "تم إرسال الإعلان للمراجعة": "Annonce soumise pour validation", "تم إرسال المنتج للمراجعة": "Produit soumis pour validation",
+      "إعادة المحاولة": "Réessayer", "اتصال": "Appeler", "أنت مسجل الدخول": "Vous êtes connecté",
+      "عرض: أبيع / أؤجر / أقدم خدمة": "Offre : je vends / loue / propose un service",
+      "طلب: أبحث عن / أريد شراء أو كراء": "Demande : je recherche / souhaite acheter ou louer",
+      "العودة إلى المتجر": "Retour à la boutique", "زيارة المتجر": "Visiter la boutique"
+
     },
 
     en: {
@@ -281,7 +306,31 @@
       "إلغاء": "Cancel",
       "الكل": "All",
       "أضف للسلة +": "Add to Cart +",
-      "أضف إلى السلة": "Add to Cart"
+      "أضف إلى السلة": "Add to Cart",
+      "العربية": "Arabic", "Français": "French", "English": "English",
+      "السياحة": "Tourism", "أخرى": "Other", "بيع / عرض وطلبات": "Offers & Requests",
+      "طلب أبحث عنه": "Wanted", "سوق العقارات والسيارات والخدمات": "Real Estate, Cars & Services Marketplace",
+      "اعرض ما تبيعه أو تؤجره، أو انشر طلباً تبحث من خلاله عما تحتاجه.": "List what you sell or rent, or post what you are looking for.",
+      "السعر (اختياري)": "Price (optional)", "السعر (اتركه فارغاً عند عدم التحديد)": "Price (leave blank if not specified)",
+      "المدينة / الولاية": "City / Wilaya", "رابط صورة HTTPS (اختياري)": "HTTPS image URL (optional)",
+      "كل إعلان يمر بمراجعة الإدارة قبل ظهوره في السوق.": "Every listing is reviewed by the administration before publication.",
+      "كل الإعلانات تخضع لمراجعة الإدارة قبل النشر.": "All listings are reviewed before publication.",
+      "لا توجد إعلانات مطابقة حالياً. كن أول من ينشر إعلاناً.": "No matching listings yet. Be the first to post one.",
+      "إضافة إعلان مجاني": "Post a Free Listing", "الطلبات المرتبطة بمنتجاتي": "Orders for My Products", "القسم": "Category",
+      "هاتف التواصل": "Contact Phone", "رابط الصورة (اختياري)": "Image URL (optional)",
+      "إرسال المنتج للمراجعة": "Submit Product for Review", "إرسال للمراجعة": "Submit for Review",
+      "إضافة منتج مباشر": "Add Product Directly", "إدارة المتجر": "Store Management",
+      "المنتجات التي تنتظر المراجعة": "Products Awaiting Review", "نقاط المستخدمين": "User Points",
+      "سبب الرفض (اختياري):": "Rejection reason (optional):", "دون سعر": "No price specified",
+      "لا توجد إعلانات.": "No listings.", "لا توجد عناصر هنا.": "No items here.", "فشل الطلب": "Order failed",
+      "تم تحديث الطلب": "Order updated", "تم نشر الإعلان": "Listing published", "تم نشر المنتج": "Product published",
+      "تمت الموافقة على المنتج": "Product approved", "تم رفض الإعلان": "Listing rejected", "تم رفض المنتج": "Product rejected",
+      "تم إرسال الإعلان للمراجعة": "Listing submitted for review", "تم إرسال المنتج للمراجعة": "Product submitted for review",
+      "إعادة المحاولة": "Retry", "اتصال": "Call", "أنت مسجل الدخول": "You are logged in",
+      "عرض: أبيع / أؤجر / أقدم خدمة": "Offer: I sell / rent / provide a service",
+      "طلب: أبحث عن / أريد شراء أو كراء": "Wanted: I am looking for / want to buy or rent",
+      "العودة إلى المتجر": "Back to Store", "زيارة المتجر": "Visit Store"
+
     }
   };
 
@@ -295,14 +344,15 @@
     "[data-no-translate]",
     ".product-card",
     ".product-item",
-    ".products-grid",
+    ".product",
     ".listing-card",
     ".classified-card",
     ".classified-item",
-    ".ads-grid",
     ".seller-product",
     ".seller-listing",
     ".order-item",
+    ".order-row",
+    ".admin-item",
     ".cart-item",
     ".user-content",
     ".dynamic-content"
@@ -369,53 +419,42 @@
 
     if (node.nodeType === Node.TEXT_NODE) {
       const parent = node.parentElement;
-
       if (!parent || isExcluded(parent)) return;
-
-      if (["SCRIPT", "STYLE", "NOSCRIPT"].includes(parent.tagName)) {
-        return;
-      }
-
+      if (["SCRIPT", "STYLE", "NOSCRIPT"].includes(parent.tagName)) return;
       const original = saveOriginalText(node);
-
       if (original.trim()) {
         const translated = translateText(original);
-
-        if (node.nodeValue !== translated) {
-          node.nodeValue = translated;
-        }
+        if (node.nodeValue !== translated) node.nodeValue = translated;
       }
-
       return;
     }
 
     if (node.nodeType !== Node.ELEMENT_NODE) return;
-
     const element = node;
+    if (["SCRIPT", "STYLE", "NOSCRIPT"].includes(element.tagName)) return;
+    if (isExcluded(element)) return;
 
-    if (
-      ["SCRIPT", "STYLE", "NOSCRIPT", "INPUT", "TEXTAREA", "SELECT"]
-        .includes(element.tagName)
-    ) {
+    ["placeholder", "title", "aria-label"].forEach(attribute => {
+      if (!element.hasAttribute(attribute)) return;
+      const original = saveOriginalAttribute(element, attribute);
+      if (original === null) return;
+      const translated = translateText(original);
+      if (element.getAttribute(attribute) !== translated) element.setAttribute(attribute, translated);
+    });
+
+    // Translate fixed option labels, but never change option values or user-entered data.
+    if (element.tagName === "SELECT") {
+      Array.from(element.options).forEach(option => {
+        if (option.dataset.i18nOriginal === undefined) {
+          option.dataset.i18nOriginal = option.textContent;
+        }
+        const translated = translateText(option.dataset.i18nOriginal);
+        if (option.textContent !== translated) option.textContent = translated;
+      });
       return;
     }
 
-    if (isExcluded(element)) return;
-
-    ["placeholder", "title"].forEach(attribute => {
-      if (!element.hasAttribute(attribute)) return;
-
-      const original = saveOriginalAttribute(element, attribute);
-
-      if (original === null) return;
-
-      const translated = translateText(original);
-
-      if (element.getAttribute(attribute) !== translated) {
-        element.setAttribute(attribute, translated);
-      }
-    });
-
+    if (["INPUT", "TEXTAREA"].includes(element.tagName)) return;
     Array.from(element.childNodes).forEach(translateNode);
   }
 

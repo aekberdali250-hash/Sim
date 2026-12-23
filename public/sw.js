@@ -1,9 +1,10 @@
 
-const CACHE = "bor-shop-v3-2-i18n";
+const CACHE = "bor-shop-v4-i18n-fixed";
 
 const STATIC_ASSETS = [
   "/",
   "/style.css",
+  "/homepage-enhancement.css",
   "/app.js",
   "/i18n.js",
   "/classifieds.html",
@@ -35,34 +36,6 @@ self.addEventListener("activate", event => {
   );
 });
 
-async function injectTranslator(request) {
-  const response = await fetch(request);
-
-  if (!response.ok) return response;
-
-  const type = response.headers.get("content-type") || "";
-  if (!type.includes("text/html")) return response;
-
-  let html = await response.text();
-
-  if (!html.includes("/i18n.js")) {
-    html = html.replace(
-      /<\/body>/i,
-      '<script src="/i18n.js"></script></body>'
-    );
-  }
-
-  const headers = new Headers(response.headers);
-  headers.delete("content-length");
-  headers.set("cache-control", "no-store");
-
-  return new Response(html, {
-    status: response.status,
-    statusText: response.statusText,
-    headers
-  });
-}
-
 self.addEventListener("fetch", event => {
   const request = event.request;
 
@@ -76,11 +49,6 @@ self.addEventListener("fetch", event => {
     url.pathname === "/admin" ||
     url.pathname.startsWith("/admin/")
   ) return;
-
-  if (request.mode === "navigate") {
-    event.respondWith(injectTranslator(request));
-    return;
-  }
 
   if (!STATIC_ASSETS.includes(url.pathname)) return;
 

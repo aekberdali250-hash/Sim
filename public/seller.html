@@ -36,7 +36,7 @@
 <body>
 <header class="topbar">
   <a class="brand" href="/"><span class="brand-mark">B</span><span>BOR <b>SHOP</b><small>لوحة البائع</small></span></a>
-  <div class="top-actions"><a href="/" class="ghost">زيارة المتجر</a><button id="sellerLogout" class="ghost" type="button">تسجيل الخروج</button></div>
+  <div class="top-actions"><select id="language" aria-label="اللغة"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select><a href="/" class="ghost">زيارة المتجر</a><button id="sellerLogout" class="ghost" type="button">تسجيل الخروج</button></div>
 </header>
 <main class="seller-wrap">
   <section class="seller-hero">
@@ -57,6 +57,7 @@
   <section class="seller-panel" id="sellerContent"><p>جارٍ تحميل بيانات حسابك…</p></section>
 </main>
 <div id="sellerToast"></div>
+<script src="/i18n.js"></script>
 <script src="/seller.js"></script>
 </body>
 </html>
