@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c32">
+<link rel="stylesheet" href="/style.css">
+<title>لوحة البائع | BOR SHOP</title>
+<style>
+.seller-wrap{max-width:1100px;margin:28px auto;padding:0 16px}
+.seller-hero{background:linear-gradient(135deg,#123c32,#1d5a49);color:#fff;border-radius:20px;padding:24px;margin-bottom:20px}
+.seller-hero h1{margin:0 0 8px}.seller-hero p{margin:0;opacity:.9}
+.seller-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}
+.seller-stat,.seller-panel{background:#fff;border:1px solid #e5ebe6;border-radius:16px;padding:16px;box-shadow:0 5px 20px #123c3208}
+.seller-stat small{display:block;color:#64746b}.seller-stat strong{display:block;font-size:25px;color:#123c32;margin-top:5px}
+.seller-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.seller-tabs button{border:1px solid #d6e1d9;background:#fff;color:#123c32;border-radius:999px;padding:10px 15px;cursor:pointer}
+.seller-tabs button.active{background:#123c32;color:#fff}
+.seller-panel h2{margin-top:0;color:#123c32}
+.seller-list{display:grid;gap:10px}
+.seller-item{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid #e7ece8;border-radius:12px;padding:13px}
+.seller-item p{margin:5px 0;color:#64746b}.seller-item small{color:#64746b}
+.seller-status{display:inline-block;padding:5px 9px;border-radius:20px;background:#eef3ef;color:#315c43;font-size:12px;white-space:nowrap}
+.seller-status.pending{background:#fff5dc;color:#8a6413}.seller-status.rejected{background:#fdeaea;color:#a33232}
+.seller-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.seller-form label{display:grid;gap:6px;color:#34483c}.seller-form input,.seller-form select,.seller-form textarea{width:100%;box-sizing:border-box;border:1px solid #d7e0d9;border-radius:10px;padding:11px;font:inherit;background:#fff}
+.seller-form textarea{min-height:90px;resize:vertical}.seller-form .full{grid-column:1/-1}
+.seller-form button,.seller-primary{background:#123c32;color:#fff;border:0;border-radius:10px;padding:12px 18px;font:inherit;cursor:pointer}
+.seller-muted{color:#64746b;font-size:14px}.seller-empty{padding:18px;text-align:center;color:#64746b;background:#f7faf7;border-radius:12px}
+.seller-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.seller-top a{color:inherit;text-decoration:none}
+#sellerToast{position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;margin:auto;background:#183b2e;color:white;padding:12px 16px;border-radius:12px;display:none;z-index:20}
+@media(max-width:650px){.seller-grid{grid-template-columns:1fr}.seller-form{grid-template-columns:1fr}.seller-form .full{grid-column:auto}.seller-item{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="brand-mark">B</span><span>BOR <b>SHOP</b><small>لوحة البائع</small></span></a>
+  <div class="top-actions"><select id="language" aria-label="اللغة"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select><a href="/" class="ghost">زيارة المتجر</a><button id="sellerLogout" class="ghost" type="button">تسجيل الخروج</button></div>
+</header>
+<main class="seller-wrap">
+  <section class="seller-hero">
+    <div class="seller-top"><div><h1>لوحة البائع</h1><p id="sellerWelcome">إدارة منتجاتك وإعلاناتك وطلباتك من مكان واحد.</p></div><span>✦ BOR SHOP</span></div>
+  </section>
+  <section class="seller-grid">
+    <div class="seller-stat"><small>منتجاتك</small><strong id="statProducts">—</strong></div>
+    <div class="seller-stat"><small>إعلاناتك</small><strong id="statAds">—</strong></div>
+    <div class="seller-stat"><small>عناصر بانتظار المراجعة</small><strong id="statPending">—</strong></div>
+  </section>
+  <nav class="seller-tabs">
+    <button class="active" data-view="products">منتجاتي</button>
+    <button data-view="addProduct">إضافة منتج</button>
+    <button data-view="ads">إعلاناتي</button>
+    <button data-view="addAd">إضافة إعلان</button>
+    <button data-view="orders">طلبات منتجاتي</button>
+  </nav>
+  <section class="seller-panel" id="sellerContent"><p>جارٍ تحميل بيانات حسابك…</p></section>
+</main>
+<div id="sellerToast"></div>
+<script src="/i18n.js"></script>
+<script src="/seller.js"></script>
+</body>
+</html>
