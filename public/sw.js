@@ -1,5 +1,5 @@
 
-const CACHE = "bor-shop-v4-i18n-fixed";
+const CACHE = "bor-shop-v5-preserve-data";
 
 const STATIC_ASSETS = [
   "/",

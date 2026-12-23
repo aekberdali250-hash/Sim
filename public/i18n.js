@@ -342,6 +342,8 @@
   // Areas containing user or database content are never translated.
   const excluded = [
     "[data-no-translate]",
+    '[translate="no"]',
+    ".notranslate",
     ".product-card",
     ".product-item",
     ".product",
