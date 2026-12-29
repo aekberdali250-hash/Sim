@@ -1,36 +1,20 @@
-[
-  {
-    "id": "ext-56708651",
-    "listing_type": "offer",
-    "category": "عقارات",
-    "title": "شقة F4 للبيع – باب عزون، الجزائر الوسطى",
-    "description": "مساحة 100 م²، الطابق الأول، مجددة ومجهزة بالتدفئة المركزية والتكييف والمطبخ. الوثائق المذكورة: دفتر عقاري وعقد موثق. السعر المنشور 24,000,000 دج قابل للتفاوض. الإعلان يذكر أن العقار متاح ابتداءً من 09/2027؛ يرجى تأكيد التاريخ والتوفر مع الوكالة.",
-    "price": 24000000,
-    "currency": "DZD",
-    "city": "باب عزون – الجزائر الوسطى",
-    "contact_phone": "0550579537",
-    "publisher": "REMIA IMMOBILIER",
-    "source": "Ouedkniss",
-    "source_url": "https://www.ouedkniss.com/apartment-sell-f4-alger-centre-algeria-d56708651?lang=ar",
-    "source_ad_id": "56708651",
-    "checked_at": "29/12/2026"
-  },
-  {
-    "id": "ext-59194713",
-    "listing_type": "offer",
-    "category": "عقارات",
-    "title": "شقة F3 للبيع – الشراقة",
-    "description": "مساحة 80 م²، الطابق الأول، مع موقف سيارة. الوثائق المذكورة: دفتر عقاري وعقد موثق. السعر المنشور 24,000,000 دج. يرجى تأكيد السعر والتوفر مع الوكالة.",
-    "price": 24000000,
-    "currency": "DZD",
-    "city": "الشراقة – الجزائر",
-    "contact_phone": "0770301720",
-    "publisher": "GOLDEN IMMOBILIER",
-    "source": "Ouedkniss",
-    "source_url": "https://www.ouedkniss.com/apartment-sell-f3-alger-cheraga-algeria-d59194713?lang=fr",
-    "source_ad_id": "59194713",
-    "checked_at": "29/12/2026"
-  },
+
+{
+  "id": "ext-56708651",
+  "listing_type": "offer",
+  "category": "عقارات",
+  "title": "شقة F4 للبيع – باب عزون، القصبة السفلى",
+  "description": "شقة للبيع بمساحة 100 م²، في الطابق الأول. مجددة ومجهزة بالتدفئة المركزية والتكييف والمطبخ. الوثائق المذكورة: دفتر عقاري وعقد موثق. السعر 24,000,000 دج قابل للتفاوض. تاريخ التوفر المذكور في الإعلان 09/2027، يرجى التأكد من الوكالة.",
+  "price": 24000000,
+  "currency": "DZD",
+  "city": "باب عزون – الجزائر الوسطى",
+  "contact_phone": "0550579537",
+  "publisher": "REMIA IMMOBILIER",
+  "source": "REMIA IMMOBILIER",
+  "source_url": "https://remiaimmobilier.com/proprietes/appartement-f4-a-vendre-bab-azzoune-casbah-basse/",
+  "source_ad_id": "56708651",
+  "checked_at": "29/12/2026"
+}
   {
     "id": "ext-55310212",
     "listing_type": "offer",
