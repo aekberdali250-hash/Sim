@@ -1,0 +1,198 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c32">
+<meta name="description" content="BOR SHOP - منصة تجمع التسوق والمنتجات والعقارات والسيارات والخدمات في مكان واحد.">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/homepage-enhancement.css">
+<title>BOR SHOP | سوقك في مكان واحد</title>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/" aria-label="BOR SHOP">
+    <span class="brand-word">BOR <b>SHOP</b><small>سوقك في مكان واحد</small></span>
+  </a>
+  <nav class="top-actions" aria-label="القائمة الرئيسية">
+    <a class="nav-home" href="/">الرئيسية</a>
+    <a href="#catalog">المنتجات</a>
+    <a href="/classifieds.html">العقارات والسيارات</a>
+    <select id="language" aria-label="اللغة">
+      <option value="ar">العربية</option>
+      <option value="fr">Français</option>
+      <option value="en">English</option>
+    </select>
+    <button id="accountBtn" class="ghost">حسابي</button>
+    <button id="cartBtn" class="cart">السلة <span id="cartCount">0</span></button>
+    <a class="admin-link" href="/admin">الإدارة</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">مرحباً بك في BOR SHOP</span>
+    <h1>كل ما تبحث عنه،<br><em>في مكان واحد.</em></h1>
+    <p>تسوّق المنتجات، اكتشف العقارات والسيارات، وابحث عن الخدمات والفرص. منصة واحدة تجمع البائعين والباحثين بسهولة.</p>
+    <div class="hero-actions">
+      <a href="#catalog" class="primary-link">اكتشف المنتجات <span>←</span></a>
+      <a href="/classifieds.html" class="secondary-link">تصفح كل الإعلانات</a>
+    </div>
+    <div class="hero-trust">
+      <span>✓ التسجيل مجاني</span>
+      <span>✓ إعلانات بمراجعة الإدارة</span>
+      <span>✓ تواصل مباشر</span>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="visual-orbit orbit-one"></div>
+    <div class="visual-orbit orbit-two"></div>
+    <div class="visual-panel">
+      <span class="visual-symbol">B</span>
+      <b>BOR SHOP</b>
+      <small>GLOBAL MARKETPLACE</small>
+    </div>
+    <div class="visual-pill pill-top">🛍️ منتجات متنوعة</div>
+    <div class="visual-pill pill-bottom">🏡 عقارات وسيارات</div>
+  </div>
+</section>
+
+<section class="quick-categories container" aria-label="أقسام السوق">
+  <a class="quick-card" href="#catalog">
+    <span class="quick-icon">🛍️</span>
+    <b>التسوق</b><small>منتجات ومتاجر</small>
+  </a>
+  <a class="quick-card" href="/classifieds.html">
+    <span class="quick-icon">🏡</span>
+    <b>العقارات</b><small>بيع وكراء</small>
+  </a>
+  <a class="quick-card" href="/classifieds.html">
+    <span class="quick-icon">🚗</span>
+    <b>السيارات</b><small>بيع وكراء</small>
+  </a>
+  <a class="quick-card" href="/classifieds.html">
+    <span class="quick-icon">🧰</span>
+    <b>الخدمات</b><small>اعثر على خدمة</small>
+  </a>
+  <a class="quick-card" href="/classifieds.html">
+    <span class="quick-icon">💼</span>
+    <b>الوظائف</b><small>فرص وعروض</small>
+  </a>
+  <a class="quick-card" href="/classifieds.html">
+    <span class="quick-icon">＋</span>
+    <b>كل الإعلانات</b><small>اكتشف المزيد</small>
+  </a>
+</section>
+
+<section id="catalog" class="container catalog-section">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">تسوّق بثقة</span>
+      <h2>منتجات مختارة</h2>
+      <p>اكتشف المنتجات المعروضة من البائعين على BOR SHOP.</p>
+    </div>
+    <input id="search" type="search" placeholder="ابحث عن منتج أو تصنيف..." aria-label="البحث عن المنتجات">
+  </div>
+  <div id="categories" class="chips"></div>
+  <div id="products" class="products-grid">
+    <div class="loading">جارٍ تحميل المنتجات...</div>
+  </div>
+</section>
+
+<section class="marketplace-band container">
+  <div>
+    <span class="eyebrow">سوق مفتوح للجميع</span>
+    <h2>هل تبحث عن شيء آخر؟</h2>
+    <p>تصفح إعلانات العقارات والسيارات والخدمات والوظائف والسياحة، أو أضف طلبك ليشاهده المهتمون.</p>
+  </div>
+  <a class="primary-link" href="/classifieds.html">اكتشف سوق الإعلانات ←</a>
+</section>
+
+<section class="seller-section container">
+  <div class="seller-illustration" aria-hidden="true">✦<span>SHOP</span></div>
+  <div class="seller-copy">
+    <span class="eyebrow">للبائعين وأصحاب المشاريع</span>
+    <h2>حوّل منتجاتك إلى فرص جديدة</h2>
+    <p>أنشئ حساب بائع مجاناً، أرسل منتجاتك، وتابع حالة مراجعتها من لوحة حسابك. لا يظهر الإعلان قبل موافقة الإدارة.</p>
+    <button id="sellerJoin" class="primary-link">ابدأ البيع مجاناً</button>
+  </div>
+</section>
+
+<section class="benefits container">
+  <div>
+    <span>🚚</span>
+    <b>تواصل واضح</b>
+    <small>اتفق مع البائع على التسليم والتفاصيل.</small>
+  </div>
+  <div>
+    <span>🛡️</span>
+    <b>مراجعة الإعلانات</b>
+    <small>تتم مراجعة الإعلانات قبل نشرها.</small>
+  </div>
+  <div>
+    <span>🌍</span>
+    <b>سوق قابل للتوسع</b>
+    <small>أقسام متعددة ولغات مختلفة.</small>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a class="brand footer-brand" href="/">
+    <span class="brand-word">BOR <b>SHOP</b><small>سوقك في مكان واحد</small></span>
+  </a>
+
+  <p>© <span id="year"></span> BOR SHOP. جميع الحقوق محفوظة.</p>
+
+  <div class="footer-links">
+    <a href="/about.html">من نحن</a>
+    <a href="/privacy.html">الخصوصية</a>
+    <a href="/terms.html">الشروط</a>
+    <a href="/contact.html">اتصل بنا</a>
+    <a href="#" id="offersLink">العروض والمكافآت</a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/profile.php?id=100085371657920"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="تابع BOR SHOP على Facebook"
+       style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#1877f2;color:#fff;font-weight:700;text-decoration:none">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V21z"/>
+      </svg>
+      Facebook
+    </a>
+
+    <!-- YouTube -->
+    <a href="https://youtube.com/@berdaliaek4332?si=-FIZ3xNIhs5VR30q"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="تابع BOR SHOP على YouTube"
+       style="display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;background:#ff0033;color:#fff;font-weight:700;text-decoration:none">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
+      </svg>
+      YouTube
+    </a>
+  </div>
+</footer>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-card">
+    <button class="close" id="closeModal">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
