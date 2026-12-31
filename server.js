@@ -12,7 +12,7 @@ const path = require("path");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const PUBLIC_DIR = path.join(__dirname, "public");
+const PUBLIC_DIR = path.join(__dirname, "Public");
 
 if (!process.env.DATABASE_URL) {
   console.error("DATABASE_URL is not configured");
@@ -172,26 +172,6 @@ async function migrate() {
       created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
     );
 
-    CREATE TABLE IF NOT EXISTS classifieds (
-      id BIGSERIAL PRIMARY KEY,
-      user_id BIGINT REFERENCES users(id) ON DELETE SET NULL,
-      listing_type TEXT NOT NULL CHECK (listing_type IN ('offer','wanted')),
-      category TEXT NOT NULL,
-      title TEXT NOT NULL,
-      description TEXT NOT NULL DEFAULT '',
-      translations JSONB NOT NULL DEFAULT '{}'::jsonb,
-      price NUMERIC(12,2),
-      currency TEXT NOT NULL DEFAULT 'DZD',
-      city TEXT NOT NULL DEFAULT '',
-      image_url TEXT NOT NULL DEFAULT '',
-      contact_phone TEXT NOT NULL,
-      contact_whatsapp TEXT NOT NULL DEFAULT '',
-      status TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','rejected')),
-      rejection_reason TEXT NOT NULL DEFAULT '',
-      created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-      reviewed_at TIMESTAMPTZ
-    );
-
     CREATE INDEX IF NOT EXISTS idx_products_public
       ON products(active, approval_status);
 
@@ -203,11 +183,6 @@ async function migrate() {
 
     CREATE INDEX IF NOT EXISTS idx_order_items_seller
       ON order_item_records(seller_id);
-
-    CREATE INDEX IF NOT EXISTS idx_classifieds_public
-      ON classifieds(status, created_at DESC);
-    CREATE INDEX IF NOT EXISTS idx_classifieds_user
-      ON classifieds(user_id, created_at DESC);
   `);
 
   // إنشاء أو تأكيد حساب المدير
@@ -794,91 +769,16 @@ app.get("/api/seller/orders", auth, sellerOnly, asyncRoute(async (req, res) => {
 }));
 
 // ================================
-// CLASSIFIED ADS
-// ================================
-
-app.get("/api/classifieds", asyncRoute(async (req, res) => {
-  const r = await pool.query(
-    `SELECT a.*, u.name AS publisher
-     FROM classifieds a LEFT JOIN users u ON u.id=a.user_id
-     WHERE a.status='approved'
-     ORDER BY a.created_at DESC LIMIT 500`
-  );
-  res.json({ listings: r.rows });
-}));
-
-app.get("/api/classifieds/mine", auth, asyncRoute(async (req, res) => {
-  const r = await pool.query(
-    `SELECT * FROM classifieds WHERE user_id=$1
-     ORDER BY created_at DESC LIMIT 300`, [req.user.id]
-  );
-  res.json({ listings: r.rows });
-}));
-
-app.post("/api/classifieds", auth, asyncRoute(async (req, res) => {
-  const b = req.body || {};
-  const listingType = clean(b.listing_type);
-  const category = clean(b.category);
-  const title = clean(b.title);
-  const description = clean(b.description);
-  const phone = clean(b.contact_phone);
-  const price = b.price === "" || b.price == null ? null : Number(b.price);
-  const imageUrl = clean(b.image_url);
-  if (!["offer", "wanted"].includes(listingType) || !category ||
-      title.length < 4 || title.length > 120 || description.length > 4000 ||
-      phone.length < 5 || phone.length > 40 ||
-      (price !== null && (!Number.isFinite(price) || price < 0)) ||
-      (imageUrl && !/^https:\/\//i.test(imageUrl))) {
-    return res.status(400).json({ error: "يرجى التحقق من بيانات الإعلان ورقم الهاتف ورابط الصورة (HTTPS)" });
-  }
-  const translations = b.translations && typeof b.translations === "object" && !Array.isArray(b.translations)
-    ? b.translations : {};
-  const r = await pool.query(
-    `INSERT INTO classifieds
-     (user_id,listing_type,category,title,description,translations,price,currency,city,image_url,contact_phone,contact_whatsapp,status)
-     VALUES($1,$2,$3,$4,$5,$6::jsonb,$7,$8,$9,$10,$11,$12,'pending') RETURNING id`,
-    [req.user.id, listingType, category, title, description, JSON.stringify(translations),
-     price, clean(b.currency) || "DZD", clean(b.city), imageUrl, phone, clean(b.contact_whatsapp)]
-  );
-  res.status(201).json({ message: "تم إرسال الإعلان للمراجعة قبل النشر", id: r.rows[0].id });
-}));
-
-app.get("/api/admin/classifieds", auth, adminOnly, asyncRoute(async (req, res) => {
-  const r = await pool.query(
-    `SELECT a.*,u.name AS publisher,u.email AS publisher_email
-     FROM classifieds a LEFT JOIN users u ON u.id=a.user_id
-     ORDER BY CASE WHEN a.status='pending' THEN 0 ELSE 1 END, a.created_at DESC
-     LIMIT 500`
-  );
-  res.json({ listings: r.rows });
-}));
-
-app.patch("/api/admin/classifieds/:id/review", auth, adminOnly, asyncRoute(async (req, res) => {
-  const status = clean(req.body.status);
-  if (!["approved", "rejected"].includes(status)) {
-    return res.status(400).json({ error: "حالة مراجعة الإعلان غير صحيحة" });
-  }
-  const r = await pool.query(
-    `UPDATE classifieds SET status=$1,rejection_reason=$2,reviewed_at=NOW()
-     WHERE id=$3 RETURNING *`,
-    [status, clean(req.body.reason), req.params.id]
-  );
-  if (!r.rowCount) return res.status(404).json({ error: "الإعلان غير موجود" });
-  res.json({ listing: r.rows[0] });
-}));
-
-// ================================
 // ADMIN SUMMARY
 // ================================
 
 app.get("/api/admin/summary", auth, adminOnly, asyncRoute(async (req, res) => {
-  const [u, p, o, pend, points, pendingAds] = await Promise.all([
+  const [u, p, o, pend, points] = await Promise.all([
     pool.query("SELECT COUNT(*)::int n FROM users"),
     pool.query("SELECT COUNT(*)::int n FROM products WHERE active=TRUE AND approval_status='approved'"),
     pool.query("SELECT COUNT(*)::int n FROM orders"),
     pool.query("SELECT COUNT(*)::int n FROM products WHERE approval_status='pending'"),
-    pool.query("SELECT COALESCE(SUM(points),0)::bigint n FROM users"),
-    pool.query("SELECT COUNT(*)::int n FROM classifieds WHERE status='pending'")
+    pool.query("SELECT COALESCE(SUM(points),0)::bigint n FROM users")
   ]);
 
   res.json({
@@ -886,7 +786,6 @@ app.get("/api/admin/summary", auth, adminOnly, asyncRoute(async (req, res) => {
     products: p.rows[0].n,
     orders: o.rows[0].n,
     pendingProducts: pend.rows[0].n,
-    pendingAds: pendingAds.rows[0].n,
     totalPoints: points.rows[0].n
   });
 }));
